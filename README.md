@@ -7,6 +7,11 @@
 - 설정·성장·밸런스 변경 기록: [SETTING.md](SETTING.md)
 - 회고: [retrospective.md](retrospective.md)
 
+## 한눈에 보는 흐름
+테두리 색이 그 단계를 맡는 쪽입니다(금색 = 코드, 청록 = 외부 서비스(API 서버 · DB), 금색 채움 = 사람). 빨간 선은 실패하거나 되돌아가는 길입니다.
+
+<p align="center"><img src="docs/flowchart.svg" alt="로그인 → 영웅 고르기 → 오늘 패턴으로 플레이 → 기록 보내기 → 서버 재계산·버그 판정 → Supabase 저장 → 랭킹" width="620"></p>
+
 ## 구성
 | 부분 | 기술 | 위치 | 배포 |
 |---|---|---|---|

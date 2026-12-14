@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1030" width="720" height="1030" role="img" aria-label="게스트나 아이디, 구글로 로그인하고 영웅을 고른 뒤 오늘 날짜로 고정된 출현 패턴에서 최대 20분 플레이하고, 기록을 보내면 서버가 점수를 다시 계산해 불가능한 기록은 버그로 표시하고 Supabase에 저장해 오늘과 시즌 랭킹에 반영하는 흐름">
+<defs>
+  <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c8aa6e"/></marker>
+  <marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0ac8b9"/></marker>
+  <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e84057"/></marker>
+  <linearGradient id="gh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0e6d2"/><stop offset="1" stop-color="#c8aa6e"/></linearGradient>
+  <linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f2236"/><stop offset="1" stop-color="#0a1428"/></linearGradient>
+</defs>
+<rect width="720" height="1030" rx="10" fill="#0a1428"/>
+<rect x="1" y="1" width="718" height="1028" rx="10" fill="none" stroke="#463714" stroke-width="2"/>
+
+<g font-family="Noto Sans KR, Malgun Gothic, sans-serif" text-anchor="middle">
+
+<!-- 줄기 화살표 -->
+<g stroke="#c8aa6e" stroke-width="2" fill="none" marker-end="url(#ag)">
+  <path d="M330 68V94"/>
+  <path d="M330 152V180"/>
+  <path d="M330 238V266"/>
+  <path d="M330 324V352"/>
+  <path d="M330 410V438"/>
+  <path d="M330 532V560"/>
+  <path d="M330 618V646"/>
+  <path d="M330 704V732"/>
+  <path d="M330 826V854"/>
+  <path d="M330 912V940"/>
+</g>
+
+<!-- 시작 -->
+<rect x="180" y="20" width="300" height="48" rx="24" fill="url(#gh)" stroke="#f0e6d2" stroke-width="2"/>
+<text x="330" y="50" fill="#010a13" font-size="16" font-weight="700">게스트 · 아이디 · 구글로 시작</text>
+
+<!-- 로그인 -->
+<rect x="180" y="96" width="300" height="56" rx="6" fill="url(#gb)" stroke="#0ac8b9" stroke-width="2"/>
+<text x="330" y="120" fill="#f0e6d2" font-size="15" font-weight="700">로그인 · 가입 (Render API)</text>
+<text x="330" y="140" fill="#a09b8c" font-size="12">비밀번호 bcrypt · 구글 확인 → 토큰</text>
+<path d="M180 124H128" stroke="#e84057" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+<rect x="14" y="100" width="112" height="48" rx="6" fill="#2a0d14" stroke="#e84057" stroke-width="2"/>
+<text x="70" y="122" fill="#f0e6d2" font-size="13" font-weight="700">로그인 실패</text>
+<text x="70" y="139" fill="#e84057" font-size="11">메시지 · 다시 입력</text>
+<path d="M70 100V44H176" stroke="#e84057" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+
+<!-- 대기 화면 -->
+<rect x="180" y="182" width="300" height="56" rx="8" fill="url(#gh)" stroke="#f0e6d2" stroke-width="2"/>
+<text x="330" y="206" fill="#010a13" font-size="15" font-weight="900">대기 화면 · 영웅 고르기</text>
+<text x="330" y="226" fill="#010a13" font-size="12">새싹은 기본, 나머지는 보스를 이겨 얻음</text>
+<path d="M480 210H556" stroke="#c8aa6e" stroke-width="2" fill="none" stroke-dasharray="6 5" marker-end="url(#ag)"/>
+<rect x="558" y="182" width="152" height="56" rx="6" fill="url(#gb)" stroke="#c8aa6e" stroke-width="2"/>
+<text x="634" y="205" fill="#f0e6d2" font-size="13" font-weight="700">랭킹 · 프로필</text>
+<text x="634" y="224" fill="#a09b8c" font-size="11">환경설정 · 도감</text>
+
+<!-- 출현 고정 -->
+<rect x="180" y="268" width="300" height="56" rx="6" fill="url(#gb)" stroke="#c8aa6e" stroke-width="2"/>
+<text x="330" y="292" fill="#f0e6d2" font-size="15" font-weight="700">오늘 날짜로 몹 출현 고정</text>
+<text x="330" y="312" fill="#a09b8c" font-size="12">같은 날(KST)은 모두 같은 패턴</text>
+
+<!-- 플레이 -->
+<rect x="180" y="354" width="300" height="56" rx="6" fill="url(#gb)" stroke="#c8aa6e" stroke-width="2"/>
+<text x="330" y="378" fill="#f0e6d2" font-size="15" font-weight="700">플레이 · 최대 20분</text>
+<text x="330" y="398" fill="#a09b8c" font-size="12">10,000점 또는 10분에 보스 등장</text>
+<path d="M484 382H554" stroke="#c8aa6e" stroke-width="2" fill="none" stroke-dasharray="6 5" marker-start="url(#ag)" marker-end="url(#ag)"/>
+<rect x="558" y="354" width="152" height="56" rx="8" fill="url(#gh)" stroke="#f0e6d2" stroke-width="2"/>
+<text x="634" y="377" fill="#010a13" font-size="13" font-weight="900">레벨업 카드</text>
+<text x="634" y="396" fill="#010a13" font-size="11">3장 중 1장 고르기</text>
+
+<!-- 중간에 그만뒀나? -->
+<path d="M330 440L470 486L330 532L190 486Z" fill="#0a1428" stroke="#c8aa6e" stroke-width="2"/>
+<text x="330" y="481" fill="#f0e6d2" font-size="14" font-weight="700">일시정지에서</text>
+<text x="330" y="500" fill="#f0e6d2" font-size="14" font-weight="700">그만뒀나?</text>
+<path d="M190 486H128" stroke="#e84057" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+<text x="160" y="478" fill="#e84057" font-size="12">예</text>
+<rect x="14" y="462" width="112" height="48" rx="6" fill="#2a0d14" stroke="#e84057" stroke-width="2"/>
+<text x="70" y="484" fill="#f0e6d2" font-size="13" font-weight="700">기록 안 보냄</text>
+<text x="70" y="501" fill="#e84057" font-size="11">다시 하기 · 대기로</text>
+<path d="M70 462V210H176" stroke="#e84057" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+<text x="344" y="552" fill="#a09b8c" font-size="12" text-anchor="start">아니오 (쓰러짐 · 20분)</text>
+
+<!-- 결과 화면 -->
+<rect x="180" y="562" width="300" height="56" rx="6" fill="url(#gb)" stroke="#c8aa6e" stroke-width="2"/>
+<text x="330" y="586" fill="#f0e6d2" font-size="15" font-weight="700">결과 화면 · 기록 보내기</text>
+<text x="330" y="606" fill="#a09b8c" font-size="12">시간 · 처치 수 · 보스 (점수는 안 보냄)</text>
+
+<!-- 서버 재계산 -->
+<rect x="180" y="648" width="300" height="56" rx="6" fill="url(#gb)" stroke="#c8aa6e" stroke-width="2"/>
+<text x="330" y="672" fill="#f0e6d2" font-size="15" font-weight="700">서버가 점수 다시 계산</text>
+<text x="330" y="692" fill="#a09b8c" font-size="12">rules.js: 화면과 서버가 같은 규칙</text>
+
+<!-- 가능한 기록? -->
+<path d="M330 734L470 780L330 826L190 780Z" fill="#0a1428" stroke="#c8aa6e" stroke-width="2"/>
+<text x="330" y="775" fill="#f0e6d2" font-size="14" font-weight="700">설계상 가능한</text>
+<text x="330" y="794" fill="#f0e6d2" font-size="14" font-weight="700">기록인가?</text>
+<path d="M470 780H556" stroke="#e84057" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+<text x="512" y="772" fill="#e84057" font-size="12">아니오</text>
+<rect x="558" y="750" width="152" height="60" rx="6" fill="#2a0d14" stroke="#e84057" stroke-width="2"/>
+<text x="634" y="775" fill="#f0e6d2" font-size="13" font-weight="700">버그 기록</text>
+<text x="634" y="795" fill="#e84057" font-size="11">점수 0 · 최고 점수 제외</text>
+<path d="M634 810V884H484" stroke="#e84057" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+<text x="558" y="874" fill="#e84057" font-size="11">버그 표시로 저장</text>
+<text x="344" y="846" fill="#a09b8c" font-size="12" text-anchor="start">예</text>
+
+<!-- 저장 -->
+<rect x="180" y="856" width="300" height="56" rx="6" fill="#06262a" stroke="#0ac8b9" stroke-width="2"/>
+<text x="330" y="880" fill="#f0e6d2" font-size="15" font-weight="700">Supabase에 기록 저장</text>
+<text x="330" y="900" fill="#0ac8b9" font-size="12">통과하면 영웅 성장 · 새 영웅 열림</text>
+
+<!-- 랭킹 -->
+<rect x="180" y="942" width="300" height="56" rx="6" fill="#06262a" stroke="#0ac8b9" stroke-width="2"/>
+<text x="330" y="966" fill="#f0e6d2" font-size="15" font-weight="700">오늘 · 시즌 랭킹</text>
+<text x="330" y="986" fill="#0ac8b9" font-size="12">유저당 최고 1줄 · 게스트 · 버그 제외</text>
+</g>
+</svg>
